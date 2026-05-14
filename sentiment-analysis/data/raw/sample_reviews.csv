@@ -1,0 +1,27 @@
+review_text,sentiment,nps_score
+"I absolutely love this product! Best purchase I have made in years.",positive,10
+"Outstanding service from start to finish. Highly recommend to everyone.",positive,9
+"The quality is superb and delivery was incredibly fast. Very impressed.",positive,9
+"Fantastic experience overall. Customer support was very helpful and responsive.",positive,10
+"Great value for money. The team was professional and efficient.",positive,9
+"The product is okay. Nothing special but it gets the job done.",neutral,7
+"Delivery was on time. The item matches the description provided.",neutral,8
+"Average quality for the price. Neither impressed nor disappointed.",neutral,7
+"Customer service was acceptable. My issue was eventually resolved.",neutral,8
+"Decent product. A few minor improvements could make it great.",neutral,7
+"Terrible experience. The product broke after two days of use.",negative,2
+"Very disappointed. Does not match the description at all.",negative,3
+"Customer support was unhelpful and dismissive of my complaints.",negative,1
+"Waste of money. Would not recommend to anyone at all.",negative,0
+"Arrived damaged and the return process was a nightmare.",negative,2
+"Multiple defects out of the box. Extremely frustrating experience.",negative,1
+"The worst purchase I have ever made. Avoid at all costs.",negative,0
+"Poor quality materials. Looks nothing like the photos online.",negative,2
+"I am a loyal customer now. This product changed my workflow completely.",positive,10
+"Smooth onboarding process and the features are very intuitive.",positive,9
+"Functional and reliable product. Would appreciate more colour options though.",neutral,7
+"It does the job well. Packaging was a bit excessive in my opinion.",neutral,8
+"Very delayed by two weeks with no communication whatsoever from the team.",negative,1
+"Features advertised are simply not present in the actual product.",negative,3
+"Five stars — does exactly what it promises and more than expected.",positive,10
+"Not bad, not great. I would probably buy again if the price drops.",neutral,7
